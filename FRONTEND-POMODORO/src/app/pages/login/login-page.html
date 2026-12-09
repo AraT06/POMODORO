@@ -1,0 +1,41 @@
+<main class="login">
+  <section class="login__card">
+    <a class="brand" routerLink="/login" aria-label="POMODORO">
+      <span>✦</span>
+      <strong>POMODORO</strong>
+    </a>
+
+    <div class="login__intro">
+      <p>Bienvenida de nuevo</p>
+      <h1>Inicia sesión</h1>
+    </div>
+
+    <form (ngSubmit)="submit()">
+      <label>
+        <span>Correo</span>
+        <input
+          type="email"
+          placeholder="tu@correo.com"
+          autocomplete="email"
+          [value]="email()"
+          (input)="email.set($any($event.target).value)"
+        />
+      </label>
+
+      <label>
+        <span>Contraseña</span>
+        <input
+          type="password"
+          placeholder="••••••••"
+          autocomplete="current-password"
+          [value]="password()"
+          (input)="password.set($any($event.target).value)"
+        />
+      </label>
+
+      <button type="submit">Entrar</button>
+    </form>
+
+    <p class="login__hint">Modo demo: cualquier correo y contraseña te lleva al panel.</p>
+  </section>
+</main>

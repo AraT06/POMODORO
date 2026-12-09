@@ -1,0 +1,16 @@
+{
+  "name": "backend-pomodoro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API minima para Pomodoro y asistente de productividad",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

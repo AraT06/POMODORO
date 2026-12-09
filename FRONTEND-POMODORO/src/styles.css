@@ -1,0 +1,61 @@
+:root {
+  --ink: #2d2040;
+  --ink-soft: #75677f;
+  --muted: #8f8196;
+  --page: #fff7f2;
+  --surface: #fffdfb;
+  --line: rgba(89, 63, 103, .13);
+  --accent: #f28b75;
+  --teal: #4b9d91;
+  --aqua: #cceee5;
+  --mint: #a9dfd0;
+  --lime: #d9e9a8;
+  --rose: #f4b3b7;
+  --lavender: #c7b9e9;
+  --peach: #ffd2bd;
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --heading-font: Georgia, "Times New Roman", serif;
+  --shadow: 0 24px 70px rgba(71, 44, 75, .13);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--page);
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 0%, rgba(242, 139, 117, .28), transparent 30rem),
+    radial-gradient(circle at 92% 10%, rgba(199, 185, 233, .28), transparent 32rem),
+    linear-gradient(135deg, #fff7f2 0%, #f4fbf4 52%, #f6f0ff 100%),
+    var(--page);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

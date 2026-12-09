@@ -1,0 +1,17 @@
+<section class="page-hero">
+  <div>
+    <p>Mezcla ambiental</p>
+    <h1>Audio inmersivo</h1>
+  </div>
+  <strong>{{ state.muted() ? 'Silenciado' : 'Activo' }}</strong>
+</section>
+
+<section class="audio-grid">
+  <app-glass-panel title="Canales" action="•••">
+    <app-audio-panel [muted]="state.muted()" (muteChange)="state.setMuted($event)" />
+  </app-glass-panel>
+
+  <app-glass-panel title="Perfil actual" action="•••">
+    <app-ambient-scene [weather]="state.activeWeather()" />
+  </app-glass-panel>
+</section>

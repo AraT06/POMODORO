@@ -1,0 +1,50 @@
+<section class="page-hero">
+  <div>
+    <p>Panel principal Pomodoro</p>
+    <h1>Bienvenida, Aracely Tito</h1>
+  </div>
+  <a routerLink="/pomodoro">Iniciar enfoque</a>
+</section>
+
+<section class="stats-grid">
+  @for (card of stats(); track card.label) {
+    <app-stat-card [card]="card" />
+  }
+</section>
+
+<section class="home-grid">
+  <app-glass-panel title="Resumen ambiental" action="•••">
+    <app-ambient-scene [weather]="state.activeWeather()" />
+  </app-glass-panel>
+
+  <app-glass-panel title="Etapas del árbol" action="•••">
+    <app-progress-tree [depth]="state.focusSessions()" [wind]="state.activeWeather().wind" />
+  </app-glass-panel>
+</section>
+
+<section class="home-insights" aria-label="Acciones rápidas">
+  <article class="insight insight--peach">
+    <span class="insight__icon">✦</span>
+    <div>
+      <strong>Tu siguiente paso</strong>
+      <p>Elige una tarea concreta y conviértela en un bloque de enfoque.</p>
+    </div>
+    <a routerLink="/pomodoro">Empezar</a>
+  </article>
+  <article class="insight insight--mint">
+    <span class="insight__icon">☼</span>
+    <div>
+      <strong>Ritual recomendado</strong>
+      <p>25 min de trabajo, 5 min de descanso y cero notificaciones.</p>
+    </div>
+    <a routerLink="/ajustes">Configurar</a>
+  </article>
+  <article class="insight insight--lavender">
+    <span class="insight__icon">↗</span>
+    <div>
+      <strong>Observa tu crecimiento</strong>
+      <p>Cada sesión alimenta una nueva fase de tu árbol.</p>
+    </div>
+    <a routerLink="/progreso">Ver progreso</a>
+  </article>
+</section>
